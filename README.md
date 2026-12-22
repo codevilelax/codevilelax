@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou o Pedro Vilela 👋</h1>
 
 <p align="center">
-  Futuro desenvolvedor de software em Guarulhos/SP, cursando ADS na FIAP.<br>
+  Futuro desenvolvedor de software, cursando ADS na FIAP.<br>
   Construo projetos com PHP, SQL e Laravel, e tenho no suporte a sistemas a base para entender como o software funciona na prática.
 </p>
 
